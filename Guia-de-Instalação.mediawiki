@@ -6,13 +6,13 @@ Este documento detalha o passo a passo técnico para configurar o ambiente de de
 
 Antes de clonar o repositório, certifique-se de que sua máquina possui as seguintes ferramentas instaladas e configuradas:
 
-[Node.js](https://nodejs.org/) (Versão 18 LTS ou superior).
+[Node.js] (Versão 18 LTS ou superior).
 
-[PostgreSQL](https://www.postgresql.org/) (Servidor de banco de dados rodando na porta padrão 5432).
+[PostgreSQL] (Servidor de banco de dados rodando na porta padrão 5432).
 
-[Android Studio](https://developer.android.com/studio) (Com SDK e Emulador configurados para desenvolvimento React Native).
+[Android Studio] (Com SDK e Emulador configurados para desenvolvimento React Native).
 
-[Git](https://git-scm.com/) (Para clonagem do repositório).
+[Git] (Para clonagem do repositório).
 
 Chave de API do Google Cloud (Com Generative Language API e Places API ativadas).
 
