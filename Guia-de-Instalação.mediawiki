@@ -20,7 +20,7 @@ Chave de API do Google Cloud (Com Generative Language API e Places API ativadas)
 
 Abra seu terminal e execute os comandos abaixo para baixar o código fonte:
 
-git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
+git clone https://github.com/EduardoSilva03/projeto_tcc.git
 cd projeto_tcc
 
 
@@ -124,9 +124,10 @@ O projeto é dividido em três pastas principais. Você deve instalar as depend�
 
 4.1. Backend (API)
 
+```bash
 cd backend
 npm install
-
+```
 
 Configuração de Variáveis:
 
