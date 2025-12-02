@@ -141,15 +141,17 @@ Certifique-se de que as credenciais do banco de dados no arquivo backend/db.js c
 
 4.2. Frontend Web
 
+```bash
 cd frontend
 npm install
-
+```
 
 4.3. Frontend Mobile
 
+```bash
 cd AppMobile
 npm install
-
+```
 
 ⚠️ Atenção Crítica para Mobile:
 O Android Emulator não reconhece localhost. Você deve alterar o IP da API nos arquivos do App Mobile para o IP da sua máquina na rede local (ex: 192.168.0.X).
@@ -170,31 +172,37 @@ Para rodar a solução completa, mantenha 4 terminais abertos:
 
 Terminal 1 (Backend):
 
+```bash
 cd backend
 npm run dev
-
+```
 
 Terminal 2 (Frontend Web):
 
+```bash
 cd frontend
 npm start
-
+```
 
 Terminal 3 (Metro Bundler):
 
+```bash
 cd AppMobile
 npx react-native start
-
+```
 
 Terminal 4 (Compilação Android):
 
+```bash
 cd AppMobile
 npx react-native run-android
-
+```
 
 ✅ Testes Automatizados
 
 Para validar a integridade do sistema e a conexão com as APIs de I.A., execute os testes unitários no backend:
 
+```bash
 cd backend
 npm test
+```
