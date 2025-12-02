@@ -41,4 +41,4 @@ Este projeto utiliza uma arquitetura moderna baseada inteiramente em JavaScript/
 
 Confira o sistema em funcionamento, desde o cadastro no painel web até a reserva de visita no aplicativo mobile.
 
-[![Assista ao Vídeo no YouTube](https://www.youtube.com/watch?v=o2igIaX5OFs)
+[Assista ao Vídeo no YouTube](https://www.youtube.com/watch?v=o2igIaX5OFs)
