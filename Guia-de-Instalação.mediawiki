@@ -158,6 +158,7 @@ O Android Emulator não reconhece localhost. Você deve alterar o IP da API nos 
 
 Arquivos para alterar:
 
+```bash
 src/screens/LoginScreen.js
 
 src/screens/EmpresaSelecaoScreen.js
@@ -165,6 +166,7 @@ src/screens/EmpresaSelecaoScreen.js
 src/screens/ImovelListaScreen.js
 
 src/screens/ImovelDetalhesScreen.js
+```
 
 🚀 5. Executando o Projeto
 
